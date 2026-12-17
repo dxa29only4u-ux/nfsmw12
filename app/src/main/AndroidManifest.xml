@@ -9,7 +9,6 @@
         android:allowBackup="false"
         android:extractNativeLibs="true"
         android:hasCode="true"
-        android:icon="@mipmap/ic_launcher"
         android:label="Need for Speed Most Wanted"
         android:largeHeap="true"
         android:requestLegacyExternalStorage="true"
